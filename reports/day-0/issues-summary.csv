@@ -1,0 +1,26 @@
+priority,category,issue,affected_pages,impact,effort
+Critical,On-Page,"Homepage title truncated and generic - no keywords",1,Very High,Low
+Critical,On-Page,"Homepage meta description missing",1,Very High,Low
+Critical,On-Page,"Homepage H1 tag missing",1,Very High,Low
+Critical,On-Page,"8 pages missing meta descriptions","homepage,about-3,blog,activities,expeditions,ducky-day-out,book-online,3 blog posts",Very High,Medium
+Critical,On-Page,"6 pages missing H1 tags","homepage,about-3,blog,activities,expeditions,ducky-day-out",High,Medium
+Critical,Images,"46 images with zero descriptive alt text",All pages with images,High,Medium
+Critical,Social,"OG image missing on 27+ pages",Nearly all pages,High,Medium
+High,URL,"URL typo: multu instead of multi",1,Medium,Low
+High,Schema,"Schema markup incomplete - missing phone/hours/ratings/products",All,High,Medium
+High,Content,"No targeting for key commercial terms: adventure tours ladakh / tour operator ladakh / expedition tours himalayas",All,Very High,High
+High,Content,"Blog is stale - only 3 thin AI posts from 2024",Blog,High,High
+High,On-Page,"(old) prefix in about-3 page title",1,Medium,Low
+High,On-Page,"Spelling errors: Beginer / Serivces / Advance",3,Low,Low
+High,Local SEO,"No Google Business Profile integration apparent",All,High,Medium
+High,Branding,"Default Wix favicon",All,Low,Low
+Medium,Content,"Thin content pages under 1500 chars","activities,expeditions,book-online,contact,blog",Medium,High
+Medium,Navigation,"Many pages not linked from homepage","~10 pages",Medium,Medium
+Medium,Navigation,"No breadcrumb navigation",All,Medium,Medium
+Medium,On-Page,"Grammar error: 1 Nights 2 days",1,Low,Low
+Medium,Sitemap,"Blog posts missing from sitemap",3,Medium,Low
+Medium,On-Page,"Title inconsistency - some have truncated suffix",8,Low,Medium
+Medium,Social,"og:site_name lowercase",All,Low,Low
+Medium,Content,"Outdated promotional text - BOOK BY JANUARY 31",Homepage,Low,Low
+Medium,Schema,"No FAQ schema on pages with FAQ sections",1+,Medium,Medium
+Medium,On-Page,"Contact info in H2 tags in footer",All,Low,Medium

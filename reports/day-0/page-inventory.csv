@@ -1,0 +1,35 @@
+url,title,has_meta_desc,h1,text_length_chars,has_og_image,issues
+https://www.wetnwildexplorations.com,"Home | Wet n Wild Explorati",No,,4500,No,"Title truncated; no meta desc; no H1; no keywords"
+https://www.wetnwildexplorations.com/about-3,"(old) The Team | Wet n Wild Explorati",No,,5760,No,"Title says (old) and is truncated; no meta desc; no H1; poor URL"
+https://www.wetnwildexplorations.com/blog,"Blog | Wet n Wild Explorati",No,,1691,No,"Truncated title; no meta desc; no H1; thin content"
+https://www.wetnwildexplorations.com/activities,"Activities | Wet n Wild Explorati",No,,1017,No,"Truncated title; no meta desc; no H1; extremely thin"
+https://www.wetnwildexplorations.com/activities/whitewater-rafting-ladakh-india,"River Rafting Day Trips in Ladakh",Yes,"River Rafting Day Trips",3929,No,"H1 missing Ladakh keyword"
+https://www.wetnwildexplorations.com/activities/inflatable-kayaking-ladakh-india,"Inflatable Kayak (Ducky) Trips in Ladakh",Yes,"Inflatable Kayak (Ducky) Trips in Ladakh India",3769,No,
+https://www.wetnwildexplorations.com/activities/trekking-ladakh-india,"Trekking in Ladakh",Yes,"Trekking in Ladakh India",2473,No,"Content thin"
+https://www.wetnwildexplorations.com/activities/whitewater-kayaking-ladakh-india,"Whitewater Kayaking in India",Yes,"Whitewater Kayaking in India",8723,No,
+https://www.wetnwildexplorations.com/activities/kayak-school-ladakh-india,"Kayak School in Ladakh and Uttarakhand India",Yes,"Kayak School in India",2377,No,"Content thin"
+https://www.wetnwildexplorations.com/activities/multu-adventure-activities,"Multi Adventure Activities in Ladakh",Yes,"Ladakh A to Z",7508,No,"URL typo multu; H1 mismatch with title"
+https://www.wetnwildexplorations.com/activities/expeditions,"expeditions | Wet n Wild Explorati",No,,1018,No,"Lowercase title; truncated; no meta desc; no H1; extremely thin"
+https://www.wetnwildexplorations.com/activities/expeditions/brahmaputra-rafting-expedition-india,"The Mighty Brahmaputra Rafting Expedition",Yes,"The Mighty Brahmaputra Expedition",8621,No,
+https://www.wetnwildexplorations.com/activities/expeditions/zanskar-rafting-expedition-ladakh-india,"Zanskar River Rafting Expedition",Yes,"Zanskar River Rafting Expedition",9793,No,
+https://www.wetnwildexplorations.com/activities/expeditions/indus-rafting-expedition-ladakh-india,"Indus Rafting Expedition",Yes,"Indus River Rafting Expedition",7307,No,
+https://www.wetnwildexplorations.com/activities/weekend-rafting-trips,"Weekend Rafting Trips in Ladakh",Yes,"Weekend Rafting Trips in Ladakh",3033,No,
+https://www.wetnwildexplorations.com/activities/weekend-rafting-trips/2-nights-3-days-on-the-zanskar,"2 Nights 3 days Zanskar River Rafting Expedition",Yes,"2 Nights 3 days Zanskar River Rafting Expedition",4552,No,
+https://www.wetnwildexplorations.com/activities/weekend-rafting-trips/mini-zanskar-expedition-5-days,"Mini Zanskar River Rafting Expedition in 5 days",Yes,"Mini Zanskar River Rafting Expedition in 5 days",5568,No,
+https://www.wetnwildexplorations.com/equipment-rental,"Equipment rental",Yes,"Equipment Rental",2520,No,"Title too generic; no location"
+https://www.wetnwildexplorations.com/beginner-kayak-school,"Beginner Kayak School",Yes,"Beginer Kayak School",4053,No,"H1 typo: Beginer"
+https://www.wetnwildexplorations.com/intermediate-kayak-school,"Intermediate Kayak School",Yes,"Intermediate Kayak School",3424,No,"No location in title"
+https://www.wetnwildexplorations.com/advance-kayak-school,"Advance Kayak School",Yes,"Advance Kayak School",3487,No,"Should be Advanced"
+https://www.wetnwildexplorations.com/kali-sarda-multi-adventure-expedition,"Kali Sarda Multi Adventure River Rafting Expedition",Yes,"Kali Sarda Multi Adventure Expedition",10576,No,
+https://www.wetnwildexplorations.com/kameng-rafting-expedition-india,"Kameng River Rafting Expedition",Yes,"Kameng River Rafting Expedition",6717,No,
+https://www.wetnwildexplorations.com/ducky-day-out-near-leh,"Kayak Day Out Leh | Wet n Wild Explorati",No,,9602,No,"Truncated title; no meta desc; no H1; has FAQ without schema"
+https://www.wetnwildexplorations.com/2-days-trip-on-the-mighty-indus-river,"1 Nights 2 days Rafting trip On the Indus River",Yes,"1 Nights 2 Days Rafting Trip on the Indus River",4304,No,"Grammar: 1 Nights"
+https://www.wetnwildexplorations.com/best-whitewater-team-india,"The Team",Yes,"The Team",4629,No,"Title too generic"
+https://www.wetnwildexplorations.com/responsible-tourism,"Responsible Tourism",Yes,"Responsible Tourism",3152,No,
+https://www.wetnwildexplorations.com/contact,"Inquire / Contact",Yes,"Ready for Your Next Adventure?",1537,No,
+https://www.wetnwildexplorations.com/book-online,"Book Online | Wet n Wild Explorati",No,"Our Services",1138,No,"Truncated title; no meta desc; very thin"
+https://www.wetnwildexplorations.com/cancellation-policy,"Cancellation Policy",Yes,"Cancellation & Refund Policy",3500,No,
+https://www.wetnwildexplorations.com/service-page/rafting-expedition,"Rafting Expedition | Wet n Wild Explorati",Yes,"Rafting Expedition",1703,Yes,"Truncated title; Wix booking page"
+https://www.wetnwildexplorations.com/post/discover-the-best-rafting-destinations-in-india,"Discover the Best Rafting Destinations in India",No,"Discover the Best Rafting Destinations in India",3276,No,"No meta desc; thin AI content; author is dev dev"
+https://www.wetnwildexplorations.com/post/experience-thrilling-rafting-adventures-in-india,"Experience Thrilling Rafting Adventures in India",No,"Experience Thrilling Rafting Adventures in India",2954,No,"No meta desc; thin AI content; author is dev dev"
+https://www.wetnwildexplorations.com/post/join-us-for-unforgettable-rafting-expeditions-in-india,"Join Us for Unforgettable Rafting Expeditions in India",No,"Join Us for Unforgettable Rafting Expeditions in India",2726,No,"No meta desc; thin AI content; author is dev dev"
