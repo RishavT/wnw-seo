@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Competitive SEO Landscape - Wet n Wild Explorations</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #1a1a2e;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: #00d4ff;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #00d4ff;
+            border-bottom: 2px solid #00d4ff;
+            padding-bottom: 8px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #888;
+            margin-bottom: 40px;
+        }
+        .chart-container {
+            background: #16213e;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+        .chart-row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .chart-half {
+            flex: 1;
+            background: #16213e;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+        .legend-note {
+            font-size: 12px;
+            color: #888;
+            text-align: center;
+            margin-top: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            padding: 10px 14px;
+            text-align: left;
+            border-bottom: 1px solid #2a2a4a;
+        }
+        th {
+            background: #0f3460;
+            color: #00d4ff;
+        }
+        tr:hover {
+            background: #1a1a3e;
+        }
+        .rank-us {
+            background: #0a4a2e !important;
+            font-weight: bold;
+        }
+        .rank-competitor {
+            color: #ff6b6b;
+        }
+        .rank-aggregator {
+            color: #ffd93d;
+        }
+        .rank-govt {
+            color: #6bcb77;
+        }
+        .tag {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+        .tag-us { background: #0a4a2e; color: #6bcb77; }
+        .tag-competitor { background: #4a0a0a; color: #ff6b6b; }
+        .tag-aggregator { background: #4a3a0a; color: #ffd93d; }
+        .tag-govt { background: #0a2a4a; color: #64b5f6; }
+        .tag-international { background: #2a0a4a; color: #ce93d8; }
+        .insight-box {
+            background: #0f3460;
+            border-left: 4px solid #00d4ff;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .insight-box strong {
+            color: #00d4ff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Competitive SEO Landscape Analysis</h1>
+        <p class="subtitle">wetnwildexplorations.com | February 2026</p>
+
+        <!-- Chart 1: Our ranking across keywords -->
+        <div class="chart-container">
+            <h2>Our Current Rankings vs Target</h2>
+            <canvas id="rankingsChart" height="100"></canvas>
+            <p class="legend-note">Lower position number = better ranking. "15+" means not found in top 10 results.</p>
+        </div>
+
+        <!-- Chart 2: Competitor type distribution -->
+        <div class="chart-row">
+            <div class="chart-half">
+                <h2>Who Occupies Top 10 Spots?</h2>
+                <canvas id="competitorTypeChart" height="200"></canvas>
+                <p class="legend-note">Distribution of result types across all 6 keyword searches (60 total positions)</p>
+            </div>
+            <div class="chart-half">
+                <h2>Content Types That Rank</h2>
+                <canvas id="contentTypeChart" height="200"></canvas>
+                <p class="legend-note">What type of content occupies the top 10 positions</p>
+            </div>
+        </div>
+
+        <!-- Chart 3: Competitor frequency -->
+        <div class="chart-container">
+            <h2>Most Frequently Appearing Competitors (Across All Keywords)</h2>
+            <canvas id="competitorFreqChart" height="120"></canvas>
+        </div>
+
+        <!-- Chart 4: Keyword difficulty assessment -->
+        <div class="chart-container">
+            <h2>Keyword Difficulty vs Potential Impact</h2>
+            <canvas id="difficultyChart" height="120"></canvas>
+            <p class="legend-note">Bubble size represents estimated business impact. X-axis: difficulty (higher = harder). Y-axis: estimated weeks to rank.</p>
+        </div>
+
+        <!-- Key insights -->
+        <div class="chart-container">
+            <h2>Key Strategic Insights</h2>
+
+            <div class="insight-box">
+                <strong>Fastest Win:</strong> "river rafting ladakh" -- We already rank ~9th with just our homepage. Creating a dedicated, optimized landing page could push us to top 5 within 2-4 weeks.
+            </div>
+
+            <div class="insight-box">
+                <strong>Biggest Gap:</strong> "multi adventure trip himalayas" -- No Indian operator ranks for this. International operators dominate with Nepal/Everest content. We can be the first Indian Himalayan multi-adventure operator to claim this space.
+            </div>
+
+            <div class="insight-box">
+                <strong>Domain Name Challenge:</strong> 7 of our top local competitors have "Ladakh" in their domain name. We compensate with brand strength, unique positioning, and content quality.
+            </div>
+
+            <div class="insight-box">
+                <strong>Aggregator Strategy:</strong> For national keywords ("best rafting in india"), aggregators dominate. Rather than competing head-on, we should get featured IN these listicles while targeting long-tail keywords.
+            </div>
+
+            <div class="insight-box">
+                <strong>Content Gap:</strong> None of the top-ranking local competitors have strong blog content. Creating authoritative, helpful content is an untapped opportunity in the Ladakh adventure space.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Chart 1: Rankings comparison
+        const rankingsCtx = document.getElementById('rankingsChart').getContext('2d');
+        new Chart(rankingsCtx, {
+            type: 'bar',
+            data: {
+                labels: [
+                    'river rafting\nladakh',
+                    'adventure tours\nladakh',
+                    'best rafting\nin india',
+                    'multi adventure\ntrip himalayas',
+                    'ladakh tour\noperator',
+                    'expedition tours\nindia himalayas'
+                ],
+                datasets: [{
+                    label: 'Current Rank',
+                    data: [9, 15, 15, 15, 15, 15],
+                    backgroundColor: '#ff6b6b',
+                    borderRadius: 4
+                }, {
+                    label: 'Target Rank (30 days)',
+                    data: [3, 5, 8, 5, 5, 8],
+                    backgroundColor: '#6bcb77',
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                indexAxis: 'y',
+                scales: {
+                    x: {
+                        reverse: true,
+                        min: 1,
+                        max: 16,
+                        title: {
+                            display: true,
+                            text: 'Search Result Position (lower = better)',
+                            color: '#888'
+                        },
+                        ticks: { color: '#888' },
+                        grid: { color: '#2a2a4a' }
+                    },
+                    y: {
+                        ticks: { color: '#e0e0e0', font: { size: 11 } },
+                        grid: { color: '#2a2a4a' }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        labels: { color: '#e0e0e0' }
+                    }
+                }
+            }
+        });
+
+        // Chart 2: Competitor type distribution (pie)
+        const typeCtx = document.getElementById('competitorTypeChart').getContext('2d');
+        new Chart(typeCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Local Tour Operators', 'Aggregators/OTAs', 'International Operators', 'Directories/Portals', 'Government/Tourism Bodies', 'Blogs/Content Sites', 'Us'],
+                datasets: [{
+                    data: [21, 9, 12, 8, 1, 8, 1],
+                    backgroundColor: ['#ff6b6b', '#ffd93d', '#ce93d8', '#64b5f6', '#6bcb77', '#ff9800', '#00d4ff'],
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: { color: '#e0e0e0', font: { size: 10 }, padding: 8 }
+                    }
+                }
+            }
+        });
+
+        // Chart 3: Content type distribution
+        const contentCtx = document.getElementById('contentTypeChart').getContext('2d');
+        new Chart(contentCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Homepage', 'Service/Landing Page', 'Blog Post/Listicle', 'Destination Hub Page', 'Directory/Listing', 'Informational Guide'],
+                datasets: [{
+                    data: [22, 8, 10, 8, 5, 7],
+                    backgroundColor: ['#ff6b6b', '#00d4ff', '#ffd93d', '#ce93d8', '#64b5f6', '#6bcb77'],
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: { color: '#e0e0e0', font: { size: 10 }, padding: 8 }
+                    }
+                }
+            }
+        });
+
+        // Chart 4: Most frequent competitors
+        const freqCtx = document.getElementById('competitorFreqChart').getContext('2d');
+        new Chart(freqCtx, {
+            type: 'bar',
+            data: {
+                labels: [
+                    'E-Ladakh Tourism',
+                    'Endeavour Ladakh',
+                    'Ju-Leh Adventure',
+                    'World Expeditions',
+                    'TourMyIndia',
+                    'Ladakh Adventure Holiday',
+                    'LehLadakhIndia.com',
+                    'Leh Ladakh Tourism',
+                    'Wet n Wild (Us)',
+                    'Thrillophilia'
+                ],
+                datasets: [{
+                    label: 'Keywords in Top 10',
+                    data: [3, 3, 2, 2, 2, 2, 2, 2, 1, 1],
+                    backgroundColor: [
+                        '#ff6b6b', '#ff6b6b', '#ff6b6b', '#ce93d8', '#ffd93d',
+                        '#ff6b6b', '#64b5f6', '#64b5f6', '#00d4ff', '#ffd93d'
+                    ],
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                indexAxis: 'y',
+                scales: {
+                    x: {
+                        min: 0,
+                        max: 4,
+                        title: {
+                            display: true,
+                            text: 'Number of keywords where they appear in top 10',
+                            color: '#888'
+                        },
+                        ticks: { color: '#888', stepSize: 1 },
+                        grid: { color: '#2a2a4a' }
+                    },
+                    y: {
+                        ticks: { color: '#e0e0e0', font: { size: 11 } },
+                        grid: { color: '#2a2a4a' }
+                    }
+                },
+                plugins: {
+                    legend: { display: false }
+                }
+            }
+        });
+
+        // Chart 5: Difficulty vs Impact bubble chart
+        const diffCtx = document.getElementById('difficultyChart').getContext('2d');
+        new Chart(diffCtx, {
+            type: 'bubble',
+            data: {
+                datasets: [{
+                    label: 'river rafting ladakh',
+                    data: [{ x: 4, y: 3, r: 20 }],
+                    backgroundColor: 'rgba(107, 203, 119, 0.7)',
+                    borderColor: '#6bcb77'
+                }, {
+                    label: 'adventure tours ladakh',
+                    data: [{ x: 5, y: 5, r: 18 }],
+                    backgroundColor: 'rgba(0, 212, 255, 0.7)',
+                    borderColor: '#00d4ff'
+                }, {
+                    label: 'ladakh tour operator',
+                    data: [{ x: 6, y: 6, r: 16 }],
+                    backgroundColor: 'rgba(255, 217, 61, 0.7)',
+                    borderColor: '#ffd93d'
+                }, {
+                    label: 'multi adventure trip himalayas',
+                    data: [{ x: 7, y: 10, r: 22 }],
+                    backgroundColor: 'rgba(206, 147, 216, 0.7)',
+                    borderColor: '#ce93d8'
+                }, {
+                    label: 'best rafting in india',
+                    data: [{ x: 8, y: 12, r: 14 }],
+                    backgroundColor: 'rgba(255, 107, 107, 0.7)',
+                    borderColor: '#ff6b6b'
+                }, {
+                    label: 'expedition tours india himalayas',
+                    data: [{ x: 9, y: 14, r: 12 }],
+                    backgroundColor: 'rgba(100, 181, 246, 0.7)',
+                    borderColor: '#64b5f6'
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    x: {
+                        min: 2,
+                        max: 10,
+                        title: {
+                            display: true,
+                            text: 'Difficulty (higher = harder)',
+                            color: '#888'
+                        },
+                        ticks: { color: '#888' },
+                        grid: { color: '#2a2a4a' }
+                    },
+                    y: {
+                        min: 0,
+                        max: 16,
+                        title: {
+                            display: true,
+                            text: 'Estimated Weeks to Top 5',
+                            color: '#888'
+                        },
+                        ticks: { color: '#888' },
+                        grid: { color: '#2a2a4a' }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: { color: '#e0e0e0', font: { size: 10 }, padding: 10 }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
